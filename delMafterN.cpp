@@ -1,15 +1,5 @@
 #include <iostream>
-#include <climits>
-#include <vector>
-#include <algorithm>
-#include <string>
-#include <cstring>
-#include <set>
-#include <list>
-#include <iterator>
-#include <unordered_map>
-#include <stack>
-#include <queue>
+
 
 using namespace std;
 
