@@ -1,13 +1,5 @@
 #include <iostream>
-#include <climits>
-#include <vector>
-#include <algorithm>
-#include <string>
-#include <cstring>
-#include <set>
-#include <unordered_map>
-#include <list>
-#include <iterator>
+
 using namespace std;
 
 class Node
