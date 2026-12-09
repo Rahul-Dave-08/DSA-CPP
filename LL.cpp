@@ -378,7 +378,7 @@ void removeCycle(Node *head)
 
     slow = head;
     if (slow == fast)
-    { // sprecial case
+    { // special case
 
         while (fast->next != slow)
         {
